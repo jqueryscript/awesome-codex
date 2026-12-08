@@ -790,6 +790,9 @@ Connect Codex to browsers, data, and other services through MCP and documented b
 <!-- resource-id: codex-awesome-jasoncolapietro-suede-creator-skills -->
 - [**suede-creator-skills**](https://github.com/JasonColapietro/suede-creator-skills) - (121 ⭐) - 74 open-source Agent Skills for Claude Code and Codex.
 
+<!-- resource-id: codex-imbawallet-agent-mcp -->
+- [**IMBA Wallet Agent MCP**](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) and Codex Agent Skill (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
 ---
 
 <a id="category-c07"></a>
