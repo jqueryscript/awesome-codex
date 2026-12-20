@@ -725,7 +725,8 @@ Set up repeatable Codex jobs with actions, review loops, schedulers, and agent c
 - [**krypton**](https://github.com/jturntdev/krypton) - (129 ⭐) - Goal-based planning and proof gate for AI coding agents.
 <!-- resource-id: codex-deferred-31fbac4f006c -->
 - [**pdf-trad-to-simp-preserve-layout-kit**](https://github.com/superpilot69/pdf-trad-to-simp-preserve-layout-kit) - (118 ⭐) - PDF traditional-to-simplified Chinese conversion kit with layout-preserving scripts, Codex skill, and example source/output PDFs.
-
+- [**Modelhum**](https://github.com/dcSpark/modelhum) - (3 ⭐) - End-to-end encrypted messaging between Codex and other coding-agent sessions.
+- 
 ---
 
 <a id="category-c06"></a>
