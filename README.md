@@ -4,9 +4,9 @@
 
 A curated list of tools, skills, plugins, clients, MCP integrations, automation projects, SDKs, session utilities, and practical guides for OpenAI Codex. Resources are grouped by use case and ordered by GitHub Stars within each category.
 
-**Resources:** 584
+**Resources:** 599
 
-**Updated:** 2026-11-30
+**Updated:** 2026-12-24
 
 > GitHub Star counts reflect the latest metadata refresh and may change over time.
 
@@ -75,6 +75,8 @@ Start with OpenAI's own documentation, repositories, plugins, and examples for t
 
 Install skills and plugins, or browse collections that group reusable Codex capabilities.
 
+<!-- resource-id: codex-deferred-2e6f8494903b -->
+- [**ECC**](https://github.com/affaan-m/ECC) - (327.4k ⭐) - Install a Codex plugin with shared coding skills, MCP configuration, and hooks.
 <!-- resource-id: codex-deferred-c6cf066bb876 -->
 - [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - (153.7k ⭐) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 <!-- resource-id: codex-juliusbrussee-caveman -->
@@ -99,14 +101,16 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**AI-Research-SKILLs**](https://github.com/Orchestra-Research/AI-Research-SKILLs) - (14.8k ⭐) - Comprehensive open-source library of AI research and engineering skills for any AI model.
 <!-- resource-id: codex-petergyang-no-ai-slop -->
 - [**no-ai-slop**](https://github.com/petergyang/no-ai-slop) - (13.8k ⭐) - Removes 20+ patterns of AI slop from any piece of writing.
+<!-- resource-id: codex-kaomei-stickman-video-director -->
+- [**stickman-video-director**](https://github.com/doorlessai/stickman-video-director) - (13.3k ⭐) - Turn scripts into animated stick-figure videos with voiceover, captions, and sound effects.
+<!-- resource-id: codex-leonxlnx-cinetic -->
+- [**cinetic**](https://github.com/Leonxlnx/cinetic) - (11.4k ⭐) - Script, animate, and render launch films and product demos with editable source code.
 <!-- resource-id: codex-gamedev-skills-awesome-gamedev-agent-skills -->
 - [**awesome-gamedev-agent-skills**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - (10.7k ⭐) - Portable game development skills for Codex and other coding agents, with engine-specific instructions for Godot, Unity, Unreal, and other frameworks.
 <!-- resource-id: codex-kajisho5-ffmpeg-skill -->
 - [**ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) - (10.5k ⭐) - Give your coding agent a video editor.
 <!-- resource-id: codex-deferred-949fb7a83c7d -->
 - [**Skills**](https://github.com/MengTo/Skills) - (8.2k ⭐) - Agent skills for design, frontend development, games, and reusable workflows in Codex, Claude, Cursor, and other coding agents.
-<!-- resource-id: codex-kaomei-stickman-video-director -->
-- [**stickman-video-director**](https://github.com/kaomei/stickman-video-director) - (8k ⭐) - Turn scripts into animated stick-figure videos with voiceover, captions, and sound effects.
 <!-- resource-id: codex-remotion-dev-skills -->
 - [**skills**](https://github.com/remotion-dev/skills) - (7.9k ⭐) - Remotion skills for creating React video compositions, animations, captions, map sequences, previews, and rendered videos or stills.
 <!-- resource-id: codex-kaankiziltug-logo-design-skill -->
@@ -121,6 +125,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**awesome-codex-subagents**](https://github.com/VoltAgent/awesome-codex-subagents) - (6.5k ⭐) - A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
 <!-- resource-id: codex-conorbronsdon-avoid-ai-writing -->
 - [**avoid-ai-writing**](https://github.com/conorbronsdon/avoid-ai-writing) - (6.2k ⭐) - Skill that audits and rewrites content to remove AI writing patterns.
+<!-- resource-id: codex-google-gemini-demolab -->
+- [**demolab**](https://github.com/google-gemini/demolab) - (6.1k ⭐) - Google's demo toolkit includes Codex-installable skills for deep research, frontend design, and layered parallax pages.
 <!-- resource-id: codex-diffusionstudio-lottie -->
 - [**lottie**](https://github.com/diffusionstudio/lottie) - (5.8k ⭐) - Generate production-ready Lottie animations with Claude Code or Codex.
 <!-- resource-id: codex-jordan-gibbs-hyperresearch -->
@@ -151,6 +157,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**awesome-design-skills**](https://github.com/bergside/awesome-design-skills) - (3.8k ⭐) - List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools.
 <!-- resource-id: codex-dickwu-apple-design-skill -->
 - [**apple-design-skill**](https://github.com/dickwu/apple-design-skill) - (3.8k ⭐) - Review cross-platform UI designs against Apple Human Interface Guidelines for Flutter, Tauri, Electron, and React Native projects.
+<!-- resource-id: codex-erkamyaman-unslop-anything -->
+- [**unslop-anything**](https://github.com/erkamyaman/unslop-anything) - (3.5k ⭐) - Audit and fix generic AI-generated UI patterns in websites and mobile apps, including weak contrast, redundant cards, and misplaced controls.
 <!-- resource-id: codex-signerlabs-shipswift -->
 - [**ShipSwift**](https://github.com/signerlabs/ShipSwift) - (3.3k ⭐) - Build iOS interfaces with Agent Skills and SwiftUI components for animations, charts, and Metal shaders.
 <!-- resource-id: codex-bergside-design-md-chrome -->
@@ -163,12 +171,16 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**skills**](https://github.com/typesafe-ai/skills) - (2.9k ⭐) - Agent skills for building with TypeSafe's System One API.
 <!-- resource-id: codex-caru-ini-stack-diagram -->
 - [**stack-diagram**](https://github.com/caru-ini/stack-diagram) - (2.9k ⭐) - Generate architecture diagrams from a stack description, with official service logos and light and dark themes.
+<!-- resource-id: codex-ibelick-skills -->
+- [**ibelick/skills**](https://github.com/ibelick/skills) - (2.9k ⭐) - A collection of UI skills for layout and typography, accessibility fixes, page metadata, and animation performance.
 <!-- resource-id: codex-el4cteo-blender-skills -->
 - [**blender-skills**](https://github.com/EL4CTEO/blender-skills) - (2.8k ⭐) - Use Blender skills for modeling, UV unwrapping, texture baking, rigging, animation, and asset export.
 <!-- resource-id: codex-denissergeevitch-ex-ussr-kinship-research -->
 - [**ex-ussr-kinship-research**](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - (2.8k ⭐) - Research family history across the former USSR with archival records, traceable evidence registers, identity checks, and HTML reports.
 <!-- resource-id: codex-maxrave-dev-kotlin-footguns -->
 - [**kotlin-footguns**](https://github.com/maxrave-dev/kotlin-footguns) - (2.7k ⭐) - Agent skills for Kotlin, Compose Multiplatform, and desktop JVM pitfalls, plus a scanner for common problems.
+<!-- resource-id: codex-aaryan1524-visualize -->
+- [**Visualize**](https://github.com/Aaryan1524/Visualize) - (2.6k ⭐) - Create step-by-step visual explanations with diagrams checked against a running model, narration, and practice prompts.
 <!-- resource-id: codex-drcathicks-learning-opportunities -->
 - [**learning-opportunities**](https://github.com/DrCatHicks/learning-opportunities) - (2.6k ⭐) - A Claude or Codex skill for deliberate skill development during AI-assisted coding.
 <!-- resource-id: codex-deadinternetstudios-100x-engineer-skill -->
@@ -189,6 +201,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**dimensional-drawing**](https://github.com/enesozturk/dimensional-drawing) - (2.2k ⭐) - Create technical drawings of UI components with labeled spacing, corner radii, layers, and viewport placement, plus optional animated views.
 <!-- resource-id: codex-jtydhr88-screenwriting-skills -->
 - [**screenwriting-skills**](https://github.com/jtydhr88/screenwriting-skills) - (2.2k ⭐) - Professional agent skills for screenwriting, television writing and dramaturgy.
+<!-- resource-id: codex-xikhar-pixelcore -->
+- [**pixelcore**](https://github.com/xikhar/pixelcore) - (2.2k ⭐) - An agent skill and JavaScript engine for building pixel-art games, character sprites, and animated loops.
 <!-- resource-id: codex-morganlinton-beautifulrust -->
 - [**BeautifulRust**](https://github.com/morganlinton/BeautifulRust) - (2.1k ⭐) - Skills for writing, reviewing, and porting idiomatic Rust, with a Clippy configuration for automated lint checks.
 <!-- resource-id: codex-iart-ai-motion-skills -->
@@ -201,6 +215,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**product-engineer-skills**](https://github.com/Trystan-SA/product-engineer-skills) - (2.1k ⭐) - Use Codex skills to audit user flows, plan feature adoption, instrument product analytics, and design A/B tests.
 <!-- resource-id: codex-dozentwelve-papermorph -->
 - [**Papermorph**](https://github.com/DozenTwelve/Papermorph) - (2.1k ⭐) - Claude Code skill for creating animated, narrated, interactive web books from PDFs. Currently requires Opus 5.5.
+<!-- resource-id: codex-tielixir-blender-anything -->
+- [**blender-anything**](https://github.com/TiElixir/blender-anything) - (2.1k ⭐) - Rebuild a scene in Blender from phone video and set its scale with a known measurement.
 <!-- resource-id: codex-daveebbelaar-bama -->
 - [**bama**](https://github.com/daveebbelaar/bama) - (2k ⭐) - Research, design, build, and test native macOS apps with agent skills for Swift and SwiftUI.
 <!-- resource-id: codex-xikhar-papercraft -->
@@ -217,6 +233,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**female-portrait-director**](https://github.com/liyue-aigc/female-portrait-director) - (1.8k ⭐) - A modular Codex Skill for directing and expanding detailed AI female portrait prompts.
 <!-- resource-id: codex-deferred-093528b5f056 -->
 - [**zsh_codex**](https://github.com/tom-doerr/zsh_codex) - (1.7k ⭐) - This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line.
+<!-- resource-id: codex-cayden970207-nb3-pixel-character-craft -->
+- [**nb3-pixel-character-craft**](https://github.com/cayden970207/nb3-pixel-character-craft) - (1.6k ⭐) - Generate pixel-art game characters with Nano Banana 3 and assemble isometric or top-down sprite sheets.
 <!-- resource-id: codex-mikehasa-golive-skill -->
 - [**golive-skill**](https://github.com/mikehasa/golive-skill) - (1.6k ⭐) - Take your agent-built product live: hosting, database, domain, email, payments, on your own accounts.
 <!-- resource-id: codex-awesome-plugins-collection -->
@@ -245,12 +263,18 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**ppt-image-first**](https://github.com/NyxTides/ppt-image-first) - (1.2k ⭐) - PPT image-first skill for Codex/Claude Code/Opencode CLI.
 <!-- resource-id: codex-kubai087-kubai-icons -->
 - [**kubai-icons**](https://github.com/kubai087/kubai-icons) - (1.2k ⭐) - Create animated icons in a consistent style or reuse existing icons in React, Vue, and SVG projects.
+<!-- resource-id: codex-xzx34-paperdraw -->
+- [**PaperDraw**](https://github.com/xzx34/PaperDraw) - (1.1k ⭐) - Create and review research figures and tables with coding agents, then add the selected versions to a LaTeX paper.
+<!-- resource-id: codex-jaksenc-icon-design -->
+- [**icon-design**](https://github.com/Jaksenc/icon-design) - (1.1k ⭐) - Design SVG icon sets that match an app's existing visual style, or create a custom set from scratch.
 <!-- resource-id: codex-dodaios-ste80-humanizer -->
 - [**ste80-humanizer**](https://github.com/Dodaios/ste80-humanizer) - (1.1k ⭐) - Edit prose to remove common AI writing patterns and apply selected Simplified Technical English rules.
 <!-- resource-id: codex-deferred-45305dca266b -->
 - [**awesome-ai-plugins**](https://github.com/hashgraph-online/awesome-ai-plugins) - (1.1k ⭐) - A curated list of awesome plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCode and More.
 <!-- resource-id: codex-moh4696-cinematic-skill -->
 - [**cinematic-skill**](https://github.com/Moh4696/cinematic-skill) - (957 ⭐) - Create narrated films in code with camera moves across photos, maps, and title cards timed to the voiceover.
+<!-- resource-id: codex-moh4696-inkworks-skill -->
+- [**inkworks-skill**](https://github.com/Moh4696/inkworks-skill) - (938 ⭐) - Build interactive 3D explainers in the style of engineering drawings, with Three.js models and controls readers can use to step through a mechanism.
 <!-- resource-id: codex-franzenzenhofer-big-arrow-on-the-screen -->
 - [**big-arrow-on-the-screen**](https://github.com/franzenzenhofer/big-arrow-on-the-screen) - (889 ⭐) - Codex and Claude Code skill with a macOS CLI for temporary arrows, boxes, and text overlays that preserve keyboard focus and allow clicks through.
 <!-- resource-id: codex-ythx-101-live-panel-skill -->
@@ -259,6 +283,10 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**boring-marketing-skills**](https://github.com/boringmarketer/boring-marketing-skills) - (833 ⭐) - Marketing skills for customer research, positioning, landing pages, SEO, email campaigns, and local business promotion.
 <!-- resource-id: codex-danielwh2-sprite-stacking -->
 - [**sprite-stacking**](https://github.com/danielwh2/sprite-stacking) - (752 ⭐) - Turn four views of a pixel-art asset into stacked layers you can render as a rotatable sprite.
+<!-- resource-id: codex-jamesdimachkie-make-the-film -->
+- [**make-the-film**](https://github.com/JamesDimachkie/make-the-film) - (741 ⭐) - A skill for turning an open brief into a short film or motion piece with synchronized sound and a review pass for cuts, motion, and text.
+<!-- resource-id: codex-mocasus-unprompted -->
+- [**unprompted**](https://github.com/mocasus/unprompted) - (719 ⭐) - A Codex design plugin that scaffolds web interfaces, exports Tailwind or shadcn/ui components, and audits the result for design and accessibility issues.
 <!-- resource-id: codex-jmanico-grim-prompter -->
 - [**grim-prompter**](https://github.com/jmanico/grim-prompter) - (674 ⭐) - Build code-traced threat models with architecture-specific workflows, structured analysis methods, and proposed mitigations.
 <!-- resource-id: codex-songjianyang-xss-audit -->
@@ -407,8 +435,6 @@ Shape project behavior with AGENTS.md files, configuration templates, and contex
 
 Open Codex from an editor, desktop client, terminal interface, or remote control.
 
-<!-- resource-id: codex-deferred-2e6f8494903b -->
-- [**everything-claude-code**](https://github.com/affaan-m/everything-claude-code) - (310k ⭐) - The agent harness performance optimization system.
 <!-- resource-id: codex-deferred-c8240f914ead -->
 - [**cc-switch**](https://github.com/farion1231/cc-switch) - (156.9k ⭐) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent.
 <!-- resource-id: codex-nexu-io-open-design -->
@@ -641,6 +667,8 @@ Set up repeatable Codex jobs with actions, review loops, schedulers, and agent c
 - [**Product-Manager-Skills**](https://github.com/deanpeters/Product-Manager-Skills) - (8.2k ⭐) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
 <!-- resource-id: codex-deferred-868dd5807f24 -->
 - [**codex-with-chatgpt**](https://github.com/XiaoDuoYa/codex-with-chatgpt) - (7.7k ⭐) - ChatGPT thinks.
+<!-- resource-id: codex-orkas-ai-orkas -->
+- [**Orkas**](https://github.com/Orkas-AI/Orkas) - (7.7k ⭐) - A desktop app that breaks goals into tasks and delegates them to built-in agents and local CLI agents such as Codex.
 <!-- resource-id: codex-loopx-project-loopx -->
 - [**loopx**](https://github.com/loopx-project/loopx) - (6.8k ⭐) - A control plane with a durable state kernel for long-horizon agents and teams.
 <!-- resource-id: codex-awesome-ufomiao-zcf -->
@@ -735,6 +763,8 @@ Connect Codex to browsers, data, and other services through MCP and documented b
 
 <!-- resource-id: codex-awesome-garrytan-gstack -->
 - [**gstack**](https://github.com/garrytan/gstack) - (142.5k ⭐) - Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA.
+<!-- resource-id: codex-jackwener-opencli -->
+- [**OpenCLI**](https://github.com/jackwener/OpenCLI) - (33.7k ⭐) - Use website adapters and a Chrome extension to run browser tasks from the command line or through Codex.
 <!-- resource-id: codex-deferred-14feb4173df6 -->
 - [**serena**](https://github.com/oraios/serena) - (31.7k ⭐) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent.
 <!-- resource-id: codex-jo-inc-camofox-browser -->
@@ -1283,6 +1313,8 @@ Propose a resource with its canonical URL, suggested category, explicit maintain
 
 ## Changelog
 
+- 2026-12-24. Added seven resources for browser automation, icon design, game sprites, motion design, research figures, visual explanations, and Blender reconstruction. Updated the ECC and stickman-video-director entries.
+- 2026-12-09. Added eight resources for agent coordination, research, web design, 3D explainers, filmmaking, and pixel art.
 - 2026-11-30. Added 11 resources for game development, web design, video production, NestJS, codebase learning, app testing, and coding workflows.
 - 2026-11-25. Removed six entries whose GitHub repositories returned 404.
 - 2026-11-24. Refreshed GitHub Star counts and reordered projects within each category.
