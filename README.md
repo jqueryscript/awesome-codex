@@ -1041,7 +1041,7 @@ Inspect sessions, transcripts, token usage, logs, diagnostics, and recovery data
 - [**Codex-Level**](https://github.com/Cobb04/Codex-Level) - (96 ⭐) - A macOS menu bar app that turns lifetime Codex usage into QQ-style levels and progress.
 <!-- resource-id: codex-mangiapanejohn-dev-quotalens -->
 - [**QuotaLens**](https://github.com/mangiapanejohn-dev/QuotaLens) - (0 ⭐) - See your AI usage clearly, a macOS menu-bar gauge for Claude & Codex quotas.
-
+- [**Workspace & Quota Studio**](https://github.com/pipidoudou/codex-workflow-zh) - Client-side browser toolkit to scan ChatGPT/Codex conversations.json token usage, strip error logs, generate AGENTS.md, and migrate config.toml.
 ---
 
 <a id="category-c08"></a>
