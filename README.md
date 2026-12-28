@@ -1199,6 +1199,8 @@ Build applications and runtimes around Codex with SDKs, adapters, gateways, and 
 - [**clawmetry**](https://github.com/vivekchand/clawmetry) - (439 ⭐) - See your agent think.
 <!-- resource-id: codex-deferred-56f60ad1a131 -->
 - [**open-browser-use**](https://github.com/iFurySt/open-browser-use) - (433 ⭐) - Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple.
+<!-- resource-id: codex-yanstd888-9routerx -->
+- [**9RouterX**](https://github.com/yanstd888/9routerx) - (426 ⭐) - Self-hosted LLM gateway in one Go binary that routes Codex (plus Claude Code, Cursor, and Cline) across 416 provider entries with 248 free models, auto-failover, and per-key budgets.
 <!-- resource-id: codex-deferred-3fe3926e53eb -->
 - [**codexU**](https://github.com/shanggqm/codexU) - (359 ⭐) - macOS desktop widget for OpenAI Codex usage, quota tracking, token usage, and today task board.
 <!-- resource-id: codex-deferred-0ef8a38285a7 -->
