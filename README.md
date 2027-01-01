@@ -4,9 +4,9 @@
 
 A curated list of tools, skills, plugins, clients, MCP integrations, automation projects, SDKs, session utilities, and practical guides for OpenAI Codex. Resources are grouped by use case and ordered by GitHub Stars within each category.
 
-**Resources:** 599
+**Resources:** 600
 
-**Updated:** 2026-12-24
+**Updated:** 2027-01-01
 
 > GitHub Star counts reflect the latest metadata refresh and may change over time.
 
@@ -427,6 +427,8 @@ Shape project behavior with AGENTS.md files, configuration templates, and contex
 - [**ai-rules-sync**](https://github.com/PanisHandsome/ai-rules-sync) - (101 ⭐) - Keep one source of truth for your AI coding-agent rules.
 <!-- resource-id: codex-vzroslieigry-maxagent -->
 - [**maxagent**](https://github.com/vzroslieigry/maxagent) - (40 ⭐) - Install rules and hooks that capture lessons from agent sessions and surface relevant experience in later tasks.
+<!-- resource-id: codex-framerslab-guards-md -->
+- [**GUARDS.md**](https://github.com/framerslab/guards.md) - (1 ⭐) - Configure a Codex hook to check file access and request approval before actions such as Git pushes.
 
 ---
 
@@ -1313,6 +1315,7 @@ Propose a resource with its canonical URL, suggested category, explicit maintain
 
 ## Changelog
 
+- 2027-01-01. Added GUARDS.md to Project Instructions, Configuration & Context.
 - 2026-12-24. Added seven resources for browser automation, icon design, game sprites, motion design, research figures, visual explanations, and Blender reconstruction. Updated the ECC and stickman-video-director entries.
 - 2026-12-09. Added eight resources for agent coordination, research, web design, 3D explainers, filmmaking, and pixel art.
 - 2026-11-30. Added 11 resources for game development, web design, video production, NestJS, codebase learning, app testing, and coding workflows.
