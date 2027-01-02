@@ -1041,6 +1041,7 @@ Inspect sessions, transcripts, token usage, logs, diagnostics, and recovery data
 - [**Codex-Level**](https://github.com/Cobb04/Codex-Level) - (96 ⭐) - A macOS menu bar app that turns lifetime Codex usage into QQ-style levels and progress.
 <!-- resource-id: codex-mangiapanejohn-dev-quotalens -->
 - [**QuotaLens**](https://github.com/mangiapanejohn-dev/QuotaLens) - (0 ⭐) - See your AI usage clearly, a macOS menu-bar gauge for Claude & Codex quotas.
+- [**ai-api-probe**](https://github.com/Prinput/ai-api-probe) - (0 ⭐) - Zero-dependency Python CLI to test OpenAI Responses (/v1/responses) streaming TTFT, output TPS, and prompt-token baselines locally for Codex CLI endpoints (MIT).
 
 ---
 
