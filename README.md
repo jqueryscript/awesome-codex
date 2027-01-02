@@ -4,7 +4,7 @@
 
 A curated list of tools, skills, plugins, clients, MCP integrations, automation projects, SDKs, session utilities, and practical guides for OpenAI Codex. Resources are grouped by use case and ordered by GitHub Stars within each category.
 
-**Resources:** 599
+**Resources:** 600
 
 **Updated:** 2026-12-24
 
@@ -341,6 +341,8 @@ Install skills and plugins, or browse collections that group reusable Codex capa
 - [**NestJS Agent Skills**](https://github.com/nestjs/agent-skills) - (172 ⭐) - Build and maintain NestJS applications with official skills for endpoints, authentication, data access, testing, and deployment.
 <!-- resource-id: codex-awesome-voidful-academic-skills -->
 - [**academic-skills**](https://github.com/voidful/academic-skills) - (151 ⭐) - A complete academic research Skill suite.
+<!-- resource-id: codex-awesome-matzar2005-ops-codex-maintainer-skill -->
+- [**Maintainer Copilot**](https://github.com/matzar2005-ops/codex-maintainer-skill) - (2 ⭐) - Codex skill for triaging issues, reviewing pull requests, and checking release notes against Git history.
 
 ---
 
